@@ -1,15 +1,69 @@
-title: "Adrienne Le Meur"
-description: "Doctorante en probabilités — systèmes de particules en interaction avec mémoire"
-lang: fr
-url: "https://adrnnlm.github.io"
-baseurl: "/https-adrienne.le-meur.github.io"
-
-markdown: kramdown
-kramdown:
-  math_engine: mathjax
-
-permalink: pretty
-exclude:
-  - README.md
-  - build-preview.sh
-  - dist
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Parcours académique et responsabilités d’Adrienne Le Meur.">
+    <meta name="theme-color" content="#50316d">
+    <title>CV · Adrienne Le Meur</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,650&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body> <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <header class="site-header">
+      <div class="nav-shell"> <a class="brand" href="index.html" aria-label="Accueil — Adrienne Le Meur"> <span class="brand-mark" aria-hidden="true">A</span> <span><strong>Adrienne Le Meur</strong><small>Probabilités · systèmes à mémoire</small></span> </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-label">Menu</span><span aria-hidden="true">☰</span></button>
+        <nav id="site-nav" class="site-nav" aria-label="Navigation principale"> <a href="index.html">Accueil</a>
+          <a href="research.html">Recherche</a>
+          <a href="publications.html">Publications</a>
+          <a href="teaching.html">Enseignement</a>
+          <a href="cv.html" aria-current="page">CV</a>
+        </nav> </div>
+    </header>
+    <main id="contenu" class="page-shell">
+      <header class="page-header compact">
+        <p class="section-kicker">Parcours</p>
+        <h1>Curriculum vitæ</h1>
+      </header>
+      <h2 id="situation-actuelle">Situation actuelle</h2>
+      <div class="timeline">
+        <article>
+          <p class="timeline-date">Depuis septembre 2025</p>
+          <div>
+            <h3>Doctorat en mathématiques</h3>
+            <p>CMAP, École polytechnique et LAMA, Université Gustave Eiffel.</p>
+            <p>Direction : Pierre Monmarché et Milica Tomašević.</p>
+          </div>
+        </article> </div>
+      <h2 id="formation">Formation</h2>
+      <div class="timeline">
+        <article>
+          <p class="timeline-date">2025</p>
+          <div>
+            <h3>Master 2 — Mathématiques de la modélisation</h3>
+            <p>Sorbonne Université.</p>
+          </div>
+        </article> </div>
+      <h2 id="responsabilités">Responsabilités</h2>
+      <ul>
+        <li>Membre du comité d’organisation du séminaire des doctorantes et doctorants, de 2025 à 2027.</li>
+        <li>Membre du comité d’organisation de la conférence <a href="https://yngwomeninmaths.sciencesconf.org/">Rendez-vous for Young Women in applied mathematics: probabilities and interactions</a>.</li>
+      </ul>
+    </main>
+    <footer class="site-footer">
+      <div><strong>Adrienne Le Meur</strong><span>Doctorante en mathématiques</span></div>
+      <p>CMAP · École polytechnique &nbsp;—&nbsp; LAMA · Université Gustave Eiffel</p>
+      <p>© 2026</p>
+    </footer>
+    <script>
+      const menu = document.querySelector('.menu-toggle');
+      const navigation = document.querySelector('.site-nav');
+      menu.addEventListener('click', () => {
+        const open = navigation.classList.toggle('is-open');
+        menu.setAttribute('aria-expanded', String(open));
+      });
+    </script>
+  </body>
+</html>
